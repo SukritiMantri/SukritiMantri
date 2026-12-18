@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+I am a computational scientist (computational materials background),and I am open to opportunities in photonics, optics, computational materials, and scientific software — reach me on LinkedIn (https://www.linkedin.com/in/sukriti-mantri-3901311b1/)
+
+
 <!--
 **SukritiMantri/SukritiMantri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
